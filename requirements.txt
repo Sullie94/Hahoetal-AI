@@ -1,0 +1,6 @@
+requests
+anthropic
+openai-whisper
+sounddevice
+numpy
+python-dotenv
